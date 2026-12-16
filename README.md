@@ -1,0 +1,2 @@
+# la_ventana_no2_la_inteligencia_artificial_revista
+Aplicación publicada con COFFEB-C
